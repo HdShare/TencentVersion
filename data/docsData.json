@@ -15,8 +15,38 @@
       },
       "versions": [
         {
-          "name": "v9.3.70(16368)_41820",
+          "name": "v9.3.95(17218)_43945",
+          "detail": "Beta",
+          "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/68b3cd96e7366b0dd9c65002fd6d92ce.apk"
+        },
+        {
+          "name": "v9.3.90(17090)_43625",
           "detail": "",
+          "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.90.43625_59f33114091efd70.apk"
+        },
+        {
+          "name": "v9.3.85(16920)_43200",
+          "detail": "",
+          "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.85.43200_59f33114080dbd69.apk"
+        },
+        {
+          "name": "v9.3.80(16750)_42775",
+          "detail": "",
+          "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.80.42775_4bae4d0ebb0636b7.apk"
+        },
+        {
+          "name": "v9.3.75(16580)_42350",
+          "detail": "",
+          "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.75.42350_8b979832d5b7a366.apk"
+        },
+        {
+          "name": "v9.3.70(16410)_41925",
+          "detail": "",
+          "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.70.41925_2a98ecf56e5ef04b.apk"
+        },
+        {
+          "name": "v9.3.70(16368)_41820",
+          "detail": "Beta",
           "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/51ea2212b80029d6f3efe140442a4cde.apk"
         },
         {
@@ -36,7 +66,7 @@
         },
         {
           "name": "v9.3.60(16028)_40970",
-          "detail": "",
+          "detail": "Beta",
           "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/8601274e0da2fe303e980c16187be12b.apk"
         },
         {
@@ -166,7 +196,7 @@
         },
         {
           "name": "v9.2.25(11820)_30450",
-          "detail": "",
+          "detail": "Beta",
           "url": "https://downv6.qq.com/qqweb/QQ_1/android_apk/e4c1a9f3d8b72c01e6a5b3d9f821c0e4.apk"
         },
         {
@@ -971,6 +1001,11 @@
           "name": "v8.0.81(3220)_0x28005110",
           "detail": "",
           "url": "https://dldir1v6.qq.com/weixin/android/weixin8081android3220_0x28005110_arm64.apk"
+        },
+        {
+          "name": "v8.0.80(3220)_0x28005033",
+          "detail": "",
+          "url": "https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005033_arm64.apk"
         },
         {
           "name": "v8.0.80(3220)_0x28005032",
