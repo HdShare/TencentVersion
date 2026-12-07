@@ -7,12 +7,42 @@ hero:
   tagline: 随缘搬运
   actions:
     - theme: alt
-      text: "有效数 37/168"
+      text: "有效数 43/174"
       link: ""
 
 features:
-  - title: v9.3.70(16368)_41820
+  - title: v9.3.95(17218)_43945
+    details: "Beta"
+    linkText: Download
+    link: https://downv6.qq.com/qqweb/QQ_1/android_apk/68b3cd96e7366b0dd9c65002fd6d92ce.apk
+
+  - title: v9.3.90(17090)_43625
     details:
+    linkText: Download
+    link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.90.43625_59f33114091efd70.apk
+
+  - title: v9.3.85(16920)_43200
+    details:
+    linkText: Download
+    link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.85.43200_59f33114080dbd69.apk
+
+  - title: v9.3.80(16750)_42775
+    details:
+    linkText: Download
+    link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.80.42775_4bae4d0ebb0636b7.apk
+
+  - title: v9.3.75(16580)_42350
+    details:
+    linkText: Download
+    link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.75.42350_8b979832d5b7a366.apk
+
+  - title: v9.3.70(16410)_41925
+    details:
+    linkText: Download
+    link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.70.41925_2a98ecf56e5ef04b.apk
+
+  - title: v9.3.70(16368)_41820
+    details: "Beta"
     linkText: Download
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/51ea2212b80029d6f3efe140442a4cde.apk
 
@@ -32,7 +62,7 @@ features:
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.3.60_96e212091bfd5b3d.apk
 
   - title: v9.3.60(16028)_40970
-    details:
+    details: "Beta"
     linkText: Download
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/8601274e0da2fe303e980c16187be12b.apk
 
@@ -162,7 +192,7 @@ features:
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.2.27_e4f9a7b3c1d2e5f6a8b9c0d1e2f3a4b5.apk
 
   - title: v9.2.25(11820)_30450
-    details:
+    details: "Beta"
     linkText: Download
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/e4c1a9f3d8b72c01e6a5b3d9f821c0e4.apk
 
