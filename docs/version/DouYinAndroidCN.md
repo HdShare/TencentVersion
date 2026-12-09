@@ -7,12 +7,17 @@ hero:
   tagline: 随缘搬运
   actions:
     - theme: alt
-      text: "有效数 7/52"
+      text: "有效数 9/53"
       link: ""
 
 features:
-  - title: v41.5.0_41509900
+  - title: v41.6.0_41600100
     details:
+    linkText: Download
+    link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41600100_v41.6.0_95fc9f9-with-plugins_channel_7zip_aligned-signed_fnRTAWcpndRjzhVxXpqsDdmqCqPyKu.apk
+
+  - title: v41.5.0_41509900
+    details: "[无效]"
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/douyin_41509900_official_update_7zip_aligned-signed_qpsTyDASIedyJhodKagcEdHuYOxfYl.apk
 
@@ -22,22 +27,22 @@ features:
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41500400_v41.5.0_3d45701-with-plugins_channel_7zip_aligned-signed_FWXuogSkHyoIukIceKKDyTQRGMSkmg.apk
 
   - title: v41.5.0_41500300
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41500300_v41.5.0_6e9553a-with-plugins_channel_7zip_aligned-signed_pMIAkwnjHbLnOUgmhTehQeCFfhnOwf.apk
 
   - title: v41.5.0_41500200
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41500200_v41.5.0_5146252-with-plugins_channel_7zip_aligned-signed_SNOswatmjzEZtASBKWwDExlSUMBJUX.apk
 
   - title: v41.5.0_41500100
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41500100_v41.5.0_38a4a43-with-plugins_channel_7zip_aligned-signed_hNASfRPxaQEIYswebERdRJvKNXiOAJ.apk
 
   - title: v41.4.0_41409900
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/douyin_41409900_official_update_7zip_aligned-signed_oPVvDXxnRxSMfqXuvBpqECztbhXxqe.apk
 
@@ -52,7 +57,7 @@ features:
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41400300_v41.4.0_262cd14-with-plugins_channel_7zip_aligned-signed_pimPehVMrGsBSVLgvVYlpQvsHYjJGd.apk
 
   - title: v41.4.0_41400200
-    details:
+    details: "[无效]"
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41400200_v41.4.0_8d37cf2-with-plugins_channel_7zip_aligned-signed_gdqEReYKgCSGBkufGexELgTWbDPRPY.apk
 
@@ -82,12 +87,12 @@ features:
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41300200_v41.3.0_903d020-with-plugins_channel_7zip_aligned-signed_mQmQzkStBHaIVAFfZBsflPhSMhAgmY.apk
 
   - title: v41.3.0_41300100
-    details:
+    details: "[无效]"
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41300100_v41.3.0_1fd3058-with-plugins_channel_7zip_aligned-signed_fdanSRNeGmdGhKPCDNWBwcsnKnJHMg.apk
 
   - title: v41.2.0_41200300
-    details:
+    details: "[无效]"
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41200300_v41.2.0_0c48df3-with-plugins_channel_7zip_aligned-signed_SBczspYJBSgeWNtIUggmgEJAymtUiZ.apk
 
@@ -107,7 +112,7 @@ features:
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/douyin_41109900_official_update_7zip_aligned-signed_IPATtBmjVrhhaIbvnpMefLmuQTvIPi.apk
 
   - title: v41.1.0_41100300
-    details:
+    details: "[无效]"
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41100300_v41.1.0_923bf7f-with-plugins_channel_7zip_aligned-signed_sPCCFnoqrhQshnmeOuhGaMdSkJPtyv.apk
 
@@ -242,7 +247,7 @@ features:
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_40500300_v40.5.0_b609236-with-plugins_channel_7zip_aligned-signed_WEbglIzeKatGnAHIGVTDsKmLBdxQVJ.apk
 
   - title: v40.5.0_40500200
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_40500200_v40.5.0_2efb523-with-plugins_channel_7zip_aligned-signed_cUZBDSwgsxkMQcrCOMZKDqMvdndAqi.apk
 
@@ -257,17 +262,17 @@ features:
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_40400300_v40.4.0_f5ff39e-with-plugins_channel_7zip_aligned-signed_YYucNTvigKIKGncKNyZGjdHmKEEGnE.apk
 
   - title: v40.4.0_40400200
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_40400200_v40.4.0_bca53fb-with-plugins_channel_7zip_aligned-signed_PlBuWjSYfVspFcqugAwiRYPCUwzGJF.apk
 
   - title: v40.3.0_40309900
-    details:
+    details: "[无效]"
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/douyin_40309900_official_update_7zip_aligned-signed_tWoGiMNyBvfNmTbhzORvRfbYNtNkxe.apk
 
   - title: v31.5.0_31509922
-    details: "[无效]"
+    details:
     linkText: Download
     link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_independent_gray_31509922_v31.5.0_a98e665-with-plugins_channel_7zip_aligned-signed_oOxXdkMCmfQZEaFKhAfFWPpnpnxqsS.apk
 ---
