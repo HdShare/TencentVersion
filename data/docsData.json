@@ -993,6 +993,11 @@
       },
       "versions": [
         {
+          "name": "v8.0.81(3220)_0x28005115",
+          "detail": "",
+          "url": "https://dldir1v6.qq.com/weixin/android/weixin8081android3220_0x28005115_arm64.apk"
+        },
+        {
           "name": "v8.0.81(3220)_0x28005114",
           "detail": "",
           "url": "https://dldir1v6.qq.com/weixin/android/weixin8081android3220_0x28005114_arm64.apk"
@@ -2120,6 +2125,11 @@
         "tagline": "随缘搬运"
       },
       "versions": [
+        {
+          "name": "v41.6.0_41600300",
+          "detail": "",
+          "url": "https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41600300_v41.6.0_99c9f67-with-plugins_channel_7zip_aligned-signed_QPseiTOqNwykoboRRNlwsYeIPMsFzx.apk"
+        },
         {
           "name": "v41.6.0_41600100",
           "detail": "",
