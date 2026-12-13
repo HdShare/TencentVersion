@@ -7,10 +7,15 @@ hero:
   tagline: 随缘搬运
   actions:
     - theme: alt
-      text: "有效数 222/222"
+      text: "有效数 223/223"
       link: ""
 
 features:
+  - title: v8.0.81(3240)_0x28005131
+    details:
+    linkText: Download
+    link: https://dldir1v6.qq.com/weixin/android/weixin8081android3240_0x28005131_arm64.apk
+
   - title: v8.0.81(3240)_0x28005130
     details:
     linkText: Download

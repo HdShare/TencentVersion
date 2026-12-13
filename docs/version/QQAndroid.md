@@ -7,7 +7,7 @@ hero:
   tagline: 随缘搬运
   actions:
     - theme: alt
-      text: "有效数 43/174"
+      text: "有效数 42/174"
       link: ""
 
 features:
@@ -167,7 +167,7 @@ features:
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.2.60_2d027de571d58f90.apk
 
   - title: v9.2.55(12840)_33000
-    details:
+    details: "[无效]"
     linkText: Download
     link: https://downv6.qq.com/qqweb/QQ_1/android_apk/9.2.55_8ad932464eb5e30b.apk
 
