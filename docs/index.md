@@ -22,7 +22,7 @@ features:
     link: /version/TimAndroid
 
   - title: WeChatAndroidCN
-    details: "v8.0.81(3240)_0x28005131 ~ v5.4.0(480)_0x25040032"
+    details: "v8.0.81(3240)_0x28005131_1 ~ v5.4.0(480)_0x25040032"
     linkText: Open
     link: /version/WeChatAndroidCN
 
@@ -32,7 +32,7 @@ features:
     link: /version/WeChatAndroidGP
 
   - title: DouYinAndroidCN
-    details: "v41.6.0_41600300 ~ v31.5.0_31509922"
+    details: "v41.6.0_41609900 ~ v31.5.0_31509922"
     linkText: Open
     link: /version/DouYinAndroidCN
 ---

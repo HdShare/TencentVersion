@@ -7,10 +7,15 @@ hero:
   tagline: 随缘搬运
   actions:
     - theme: alt
-      text: "有效数 54/54"
+      text: "有效数 55/55"
       link: ""
 
 features:
+  - title: v41.6.0_41609900
+    details:
+    linkText: Download
+    link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/douyin_41609900_official_update_7zip_aligned-signed_piMPnCtJHgAQnrykQffCIVeDXhwVbV.apk
+
   - title: v41.6.0_41600300
     details:
     linkText: Download
