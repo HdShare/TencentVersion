@@ -7,10 +7,15 @@ hero:
   tagline: 随缘搬运
   actions:
     - theme: alt
-      text: "有效数 59/59"
+      text: "有效数 60/60"
       link: ""
 
 features:
+  - title: v41.8.0_41800100
+    details:
+    linkText: Download
+    link: https://n98-lf-aweme-app-ncdn.bytetos.com/obj/rocketpackagebackup/app_gray_41800100_v41.8.0_c996348-with-plugins_channel_7zip_aligned-signed_FIBXDdqaKvSNFqmQzHhglcGYrosMNl.apk
+
   - title: v41.7.0_41709900
     details:
     linkText: Download
