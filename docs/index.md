@@ -22,7 +22,7 @@ features:
     link: /version/TimAndroid
 
   - title: WeChatAndroidCN
-    details: "v8.0.82(3240)_0x28005210 ~ v5.4.0(480)_0x25040032"
+    details: "v8.0.82(3240)_0x28005211 ~ v5.4.0(480)_0x25040032"
     linkText: Open
     link: /version/WeChatAndroidCN
 
