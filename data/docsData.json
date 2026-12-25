@@ -993,6 +993,11 @@
       },
       "versions": [
         {
+          "name": "v8.0.82(3240)_0x28005211",
+          "detail": "",
+          "url": "https://dldir1v6.qq.com/weixin/android/weixin8082android3240_0x28005211_arm64.apk"
+        },
+        {
           "name": "v8.0.82(3240)_0x28005210",
           "detail": "",
           "url": "https://dldir1v6.qq.com/weixin/android/weixin8082android3240_0x28005210_arm64.apk"
